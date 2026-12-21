@@ -1,0 +1,12 @@
+# # # print("salom")  
+# # # ism = input("ism kiriting")
+# # # yosh = input("yosh kiriting")
+# # # print(f"Salom {ism} siz {yosh} yoshdasiz")
+
+# # r = int(input("radius kiriting"))
+# # print(3.14*r**2)
+# sekund = int(input("sekund sonini kiriting"))
+# print("daqiqa: ", sekund//60)
+# print("soat", sekund//3600)
+son = int(input("2 xonali son kiriting:"))
+print(son%10 + son//10)
